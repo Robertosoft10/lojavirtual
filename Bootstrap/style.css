@@ -1,0 +1,71 @@
+
+#logo1-index, #logo2-index{
+	font-size: 20pt;
+}
+#logo1-index{
+	color: #58044a;
+}
+ #logo2-index{
+	color: #58044a;
+}
+#barra-login{
+	 background-color: #ffffff; 
+	/*color: #ffffff;*/
+	font-size: 15pt;
+}
+#btn-login{
+	font-size: 12pt;
+	background-color: #58044a;
+	color: #ffffff;
+}
+#input-login{
+	font-size: 12pt;
+	height: 35px;
+}
+#link-cadastro-index{
+	text-decoration: none;
+	color: #58044a;
+}
+#barra-topo{
+		background-color: #58044a;
+		color: #ffffff;
+}
+#link-barra-topo2{
+background-color: #58044a;
+		color: #ffffff;
+}
+#link-barra-topo3{
+background-color: #58044a;
+		color: #ffffff;	
+}
+#link-menu{
+	color: #000000;
+	font-size: 12pt;
+}
+#btn-tabela{
+	text-align: right;
+}
+#btn-modal-tabela{
+	font-size: 12pt;
+}
+#texto-modal{
+	text-align: center;
+}
+#btn-modal-delete{
+	font-size: 12pt;
+	width: 30%;
+}
+#barra-modal{
+	background-color: #58044a;
+	color: #ffffff;	
+}
+#modal-produto-caixa{
+	width: 80%;
+}
+#input-editar-modal{
+width: 100%;
+text-align: left;
+}
+#imagenItem{
+	width: 200px;
+}

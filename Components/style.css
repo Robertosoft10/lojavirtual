@@ -1,0 +1,134 @@
+
+#title-img-prop{
+	font-size: 30pt;
+	color: #985b87;
+}
+#btn-mais{
+	background-color: #58044a;
+	color: #ffffff;
+}
+#btn-cart-save{
+	margin-top: -3%;
+}
+#btn-acao-cart{
+	font-size: 20pt;
+	color: #d2691e;
+}
+#logo-site{
+	font-size: 15pt;
+}
+#nome-item{
+	color: #58044a;
+	font-size: 10pt;
+}
+#descricao-item, #valor-item, #nome-compra{
+	color: #58044a;
+}
+#item-nome{
+	margin-left: 10%;
+}
+#valor-compra{
+	color: #d2691e;
+	font-size: 14pt;
+}
+.my_cart{
+	background-color: #FFDEAD;
+
+}
+.dado-compra{
+	margin-left: 10%;
+}
+.my_boleto{
+	background-color: #CDC9C9;
+	font-size: 12pt;
+	width: 30%;
+}
+.boleto{
+	width: 60%;
+	margin-left: 15%;
+	margin-top: 5%;
+	border: 1px;
+}
+#btn-imprimir{
+	background-color: #CDC9C9;
+	width: 20%;
+	height: 36px;
+	border: none;
+   font-size: 12pt;
+   margin-left: 33%;
+   cursor: pointer;
+}
+.link-login{
+	margin-top: 4%;
+}
+#link-topo, #icon-topo{
+	color: #985b87;
+	font-size: 12pt;
+}
+#link-topo a:visited{
+	color: #d2691e;
+	font-size: 12pt;
+}
+#msg-cart{
+	color: darkred;
+}
+#icon-cantact{
+	font-size: 22pt;
+}
+#pessoa-msg{
+	width: 25%;
+}
+#desc-index{
+	width: 22%;
+	background-color: #58044a;
+	color: #ffffff;
+}
+#msg-index{
+	font-size: 12pt;
+	background-color: #ffffff;
+	color: #58044a;
+}
+#propg-index{
+	color: #58044a;
+}
+#btn-carrinho{
+	background-color: #58044a;
+	color: #ffffff;
+}
+#barra-menu-links{
+	background-color: #58044a;
+	color: #ffffff;
+}
+#barra-menu-links a:hover{
+	background-color: #985b87;
+	color: #ffffff;
+}
+#icon-carrinho{
+	background-color: #58044a;
+	color: #ffffff;
+}
+#footer-site{
+	background-color: #58044a;
+	color: #ffffff;
+}
+#btn-salvar-cadastro-user{
+	background-color: #58044a;
+	color: #ffffff;
+	border: #58044a;
+}
+#btn-categoria{
+	background-color: #58044a;
+	color: #ffffff;	
+	width: 100%;
+}
+#btn-categoria a:hover{
+	background-color: #985b87;
+	color: #ffffff;	
+	width: 100%;
+}
+#img-carrinho{
+	width: 65px;
+}
+#quantia{
+	width: 30%;
+}
